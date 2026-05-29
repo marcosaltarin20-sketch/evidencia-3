@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - TechSoluciones</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-rocket"></i> TechSoluciones
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="quienes-somos.html">Quiénes somos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="servicios.html">Servicios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="galeria-fotos.html">Galería</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="galeria-videos.html">Videos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="contacto.html">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <section class="bg-light py-5">
+        <div class="container">
+            <h1 class="mb-3">Contacto</h1>
+            <p class="lead">Ponte en contacto con nosotros para tus proyectos</p>
+        </div>
+    </section>
+
+    <!-- Contenido Principal -->
+    <main class="py-5">
+        <div class="container">
+            <div class="row g-5">
+                <!-- Formulario de Contacto -->
+                <div class="col-lg-6">
+                    <h2 class="mb-4">Formulario de Contacto</h2>
+                    <form id="contactForm" novalidate>
+                        <div class="mb-3">
+                            <label for="nombre" class="form-label">Nombre Completo *</label>
+                            <input type="text" class="form-control" id="nombre" name="nombre" required>
+                            <div class="invalid-feedback">
+                                Por favor ingresa tu nombre.
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Correo Electrónico *</label>
+                            <input type="email" class="form-control" id="email" name="email" required>
+                            <div class="invalid-feedback">
+                                Por favor ingresa un email válido.
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="telefono" class="form-label">Teléfono</label>
+                            <input type="tel" class="form-control" id="telefono" name="telefono">
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="empresa" class="form-label">Empresa</label>
+                            <input type="text" class="form-control" id="empresa" name="empresa">
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="asunto" class="form-label">Asunto *</label>
+                            <select class="form-select" id="asunto" name="asunto" required>
+                                <option value="">Selecciona un asunto</option>
+                                <option value="Desarrollo Web">Desarrollo Web</option>
+                                <option value="Diseño">Diseño UI/UX</option>
+                                <option value="Aplicación Mobile">Aplicación Mobile</option>
+                                <option value="Consultoría">Consultoría</option>
+                                <option value="Soporte">Soporte Técnico</option>
+                                <option value="Otro">Otro</option>
+                            </select>
+                            <div class="invalid-feedback">
+                                Por favor selecciona un asunto.
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="mensaje" class="form-label">Mensaje *</label>
+                            <textarea class="form-control" id="mensaje" name="mensaje" rows="5" required></textarea>
+                            <div class="invalid-feedback">
+                                Por favor ingresa tu mensaje.
+                            </div>
+                        </div>
+
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="terminos" name="terminos" required>
+                            <label class="form-check-label" for="terminos">
+                                Acepto los términos y condiciones *
+                            </label>
+                            <div class="invalid-feedback">
+                                Debes aceptar los términos y condiciones.
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-lg w-100">
+                            <i class="fas fa-paper-plane me-2"></i> Enviar Mensaje
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Información de Contacto -->
+                <div class="col-lg-6">
+                    <h2 class="mb-4">Información de Contacto</h2>
+
+                    <!-- Cards de Contacto con List Group -->
+                    <div class="mb-4">
+                        <div class="card shadow-sm border-0">
+                            <div class="card-body">
+                                <h5 class="card-title mb-3">
+                                    <i class="fas fa-map-marker-alt text-primary me-2"></i> Ubicación
+                                </h5>
+                                <p class="card-text">
+                                    Calle Principal, 123<br>
+                                    28001 Madrid, España
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <div class="card shadow-sm border-0">
+                            <div class="card-body">
+                                <h5 class="card-title mb-3">
+                                    <i class="fas fa-phone text-primary me-2"></i> Teléfono
+                                </h5>
+                                <p class="card-text">
+                                    <a href="tel:+34912345678" class="text-decoration-none">+34 91 234 5678</a>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <div class="card shadow-sm border-0">
+                            <div class="card-body">
+                                <h5 class="card-title mb-3">
+                                    <i class="fas fa-envelope text-primary me-2"></i> Email
+                                </h5>
+                                <p class="card-text">
+                                    <a href="mailto:info@techsoluciones.com" class="text-decoration-none">info@techsoluciones.com</a>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <div class="card shadow-sm border-0">
+                            <div class="card-body">
+                                <h5 class="card-title mb-3">
+                                    <i class="fab fa-whatsapp text-success me-2"></i> WhatsApp
+                                </h5>
+                                <p class="card-text">
+                                    <a href="https://wa.me/34612345678" class="text-decoration-none" target="_blank">+34 61 234 5678</a>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Horario de Atención con List Group -->
+                    <div class="mb-4">
+                        <div class="card shadow-sm border-0">
+                            <div class="card-header bg-white border-bottom">
+                                <h5 class="mb-0">
+                                    <i class="fas fa-clock text-primary me-2"></i> Horario de Atención
+                                </h5>
+                            </div>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item">
+                                    <strong>Lunes - Viernes:</strong> 9:00 AM - 6:00 PM
+                                </li>
+                                <li class="list-group-item">
+                                    <strong>Sábado:</strong> 10:00 AM - 2:00 PM
+                                </li>
+                                <li class="list-group-item">
+                                    <strong>Domingo:</strong> Cerrado
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mapa -->
+            <section class="mt-5">
+                <h2 class="mb-4 text-center">Ubicación en Mapa</h2>
+                <div class="ratio ratio-16x9">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3038.8179485555636!2d-3.7037399!3d40.4168!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd4225c9e6c09e5b%3A0x5b9c7c3c3c3c3c3c!2sMadrid%2C%20Spain!5e0!3m2!1ses!2ses!4v1234567890" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </section>
+
+            <!-- Botón WhatsApp flotante -->
+            <a href="https://wa.me/34612345678" class="whatsapp-btn" target="_blank" title="Contáctanos por WhatsApp">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>TechSoluciones</h5>
+                    <p>Soluciones tecnológicas innovadoras para tu negocio.</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Enlaces Rápidos</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-light">Inicio</a></li>
+                        <li><a href="quienes-somos.html" class="text-light">Quiénes somos</a></li>
+                        <li><a href="contacto.html" class="text-light">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5>Síguenos</h5>
+                    <a href="#" class="text-light me-2"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="text-light me-2"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-light me-2"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="text-light"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            <hr>
+            <div class="text-center">
+                <p>&copy; 2026 TechSoluciones. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Validación del formulario
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            if (!this.checkValidity() === false) {
+                e.stopPropagation();
+            }
+            
+            this.classList.add('was-validated');
+
+            // Si el formulario es válido
+            if (this.checkValidity()) {
+                alert('¡Gracias por tu mensaje! Nos pondremos en contacto pronto.');
+                this.reset();
+                this.classList.remove('was-validated');
+            }
+        }, false);
+    </script>
+</body>
+</html>

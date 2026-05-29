@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiénes Somos - TechSoluciones</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-rocket"></i> TechSoluciones
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="quienes-somos.html">Quiénes somos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="servicios.html">Servicios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="galeria-fotos.html">Galería</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="galeria-videos.html">Videos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <section class="bg-light py-5">
+        <div class="container">
+            <h1 class="mb-3">Quiénes Somos</h1>
+            <p class="lead">Conoce el equipo detrás de TechSoluciones</p>
+        </div>
+    </section>
+
+    <!-- Contenido Principal -->
+    <main class="py-5">
+        <div class="container">
+            <!-- Sección de Misión, Visión, Valores con Accordion -->
+            <section class="mb-5">
+                <h2 class="text-center mb-4">Nuestra Filosofía</h2>
+                <div class="row">
+                    <div class="col-lg-8 offset-lg-2">
+                        <div class="accordion" id="accordionPhilosophy">
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+                                        <i class="fas fa-bullseye me-2"></i> Nuestra Misión
+                                    </button>
+                                </h2>
+                                <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionPhilosophy">
+                                    <div class="accordion-body">
+                                        <p>Nuestra misión es proporcionar soluciones tecnológicas innovadoras que permitan a las empresas transformar sus operaciones y alcanzar sus objetivos de negocio de manera eficiente y sostenible.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+                                        <i class="fas fa-eye me-2"></i> Nuestra Visión
+                                    </button>
+                                </h2>
+                                <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionPhilosophy">
+                                    <div class="accordion-body">
+                                        <p>Ser la empresa de referencia en soluciones tecnológicas a nivel regional, reconocida por nuestra innovación, excelencia y compromiso con el éxito de nuestros clientes.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree">
+                                        <i class="fas fa-heart me-2"></i> Nuestros Valores
+                                    </button>
+                                </h2>
+                                <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionPhilosophy">
+                                    <div class="accordion-body">
+                                        <ul class="list-unstyled">
+                                            <li><strong>Innovación:</strong> Buscamos constantemente nuevas formas de resolver problemas.</li>
+                                            <li><strong>Excelencia:</strong> Nos comprometemos con la calidad en cada proyecto.</li>
+                                            <li><strong>Integridad:</strong> Actuamos con honestidad y transparencia.</li>
+                                            <li><strong>Colaboración:</strong> Trabajamos en equipo para lograr objetivos comunes.</li>
+                                            <li><strong>Sostenibilidad:</strong> Consideramos el impacto ambiental de nuestras soluciones.</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Equipo -->
+            <section class="mb-5">
+                <h2 class="text-center mb-4">Nuestro Equipo</h2>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card shadow-sm text-center card-hover">
+                            <img src="photo-1507003211169-0a1dd7228f2d.jpg" class="card-img-top" alt="Juan García">
+                            <div class="card-body">
+                                <h5 class="card-title">Juan García</h5>
+                                <p class="card-text text-muted">CEO & Fundador</p>
+                                <p class="small">10 años de experiencia en tecnología</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card shadow-sm text-center card-hover">
+                            <img src="photo-1494790108377-be9c29b29330.jpg" class="card-img-top" alt="María López">
+                            <div class="card-body">
+                                <h5 class="card-title">María López</h5>
+                                <p class="card-text text-muted">Directora de Diseño</p>
+                                <p class="small">8 años en diseño UI/UX</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card shadow-sm text-center card-hover">
+                            <img src="photo-1507003211169-0a1dd7228f2d.jpg" class="card-img-top" alt="Carlos Rodríguez">
+                            <div class="card-body">
+                                <h5 class="card-title">Carlos Rodríguez</h5>
+                                <p class="card-text text-muted">Lead Developer</p>
+                                <p class="small">12 años desarrollando software</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card shadow-sm text-center card-hover">
+                            <img src="photo-1438761681033-6461ffad8d80.jpg" class="card-img-top" alt="Ana Martínez">
+                            <div class="card-body">
+                                <h5 class="card-title">Ana Martínez</h5>
+                                <p class="card-text text-muted">Gerente de Proyectos</p>
+                                <p class="small">6 años en gestión de proyectos</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Botón WhatsApp flotante -->
+            <a href="https://wa.me/34612345678" class="whatsapp-btn" target="_blank" title="Contáctanos por WhatsApp">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>TechSoluciones</h5>
+                    <p>Soluciones tecnológicas innovadoras para tu negocio.</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Enlaces Rápidos</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-light">Inicio</a></li>
+                        <li><a href="quienes-somos.html" class="text-light">Quiénes somos</a></li>
+                        <li><a href="contacto.html" class="text-light">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5>Síguenos</h5>
+                    <a href="#" class="text-light me-2"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="text-light me-2"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-light me-2"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="text-light"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            <hr>
+            <div class="text-center">
+                <p>&copy; 2026 TechSoluciones. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

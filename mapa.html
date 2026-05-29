@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapa - TechSoluciones</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-rocket"></i> TechSoluciones
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="quienes-somos.html">Quiénes somos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="servicios.html">Servicios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="galeria-fotos.html">Galería</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="galeria-videos.html">Videos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="mapa.html">Mapa</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <section class="bg-light py-5">
+        <div class="container">
+            <h1 class="mb-3">Nuestras Ubicaciones</h1>
+            <p class="lead">Contamos con oficinas en diferentes ciudades</p>
+        </div>
+    </section>
+
+    <!-- Contenido Principal -->
+    <main class="py-5">
+        <div class="container">
+            <!-- Oficinas con Accordion -->
+            <section class="mb-5">
+                <h2 class="text-center mb-4">Ubicaciones de Nuestras Oficinas</h2>
+                <div class="row">
+                    <div class="col-lg-8 offset-lg-2">
+                        <div class="accordion" id="accordionOfficinas">
+                            <!-- Oficina Madrid -->
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#madrid">
+                                        <i class="fas fa-map-marker-alt me-2 text-danger"></i> Madrid - Oficina Principal
+                                    </button>
+                                </h2>
+                                <div id="madrid" class="accordion-collapse collapse show" data-bs-parent="#accordionOfficinas">
+                                    <div class="accordion-body">
+                                        <div class="row">
+                                            <div class="col-md-6">
+                                                <h5>Información de Contacto</h5>
+                                                <ul class="list-unstyled">
+                                                    <li><strong>Dirección:</strong> Calle Principal, 123</li>
+                                                    <li><strong>CP:</strong> 28001 Madrid</li>
+                                                    <li><strong>Teléfono:</strong> +34 91 234 5678</li>
+                                                    <li><strong>Email:</strong> madrid@techsoluciones.com</li>
+                                                    <li><strong>Horario:</strong> Lun - Vie: 9:00 AM - 6:00 PM</li>
+                                                </ul>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <div class="ratio ratio-1x1">
+                                                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3038.8179485555636!2d-3.7037399!3d40.4168!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd4225c9e6c09e5b%3A0x5b9c7c3c3c3c3c3c!2sMadrid%2C%20Spain!5e0!3m2!1ses!2ses!4v1234567890" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Oficina Barcelona -->
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#barcelona">
+                                        <i class="fas fa-map-marker-alt me-2 text-danger"></i> Barcelona - Desarrollo
+                                    </button>
+                                </h2>
+                                <div id="barcelona" class="accordion-collapse collapse" data-bs-parent="#accordionOfficinas">
+                                    <div class="accordion-body">
+                                        <div class="row">
+                                            <div class="col-md-6">
+                                                <h5>Información de Contacto</h5>
+                                                <ul class="list-unstyled">
+                                                    <li><strong>Dirección:</strong> Paseo de Gracia, 456</li>
+                                                    <li><strong>CP:</strong> 08007 Barcelona</li>
+                                                    <li><strong>Teléfono:</strong> +34 93 345 6789</li>
+                                                    <li><strong>Email:</strong> barcelona@techsoluciones.com</li>
+                                                    <li><strong>Horario:</strong> Lun - Vie: 9:00 AM - 6:00 PM</li>
+                                                </ul>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <div class="ratio ratio-1x1">
+                                                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3031.5849585555636!2d2.1734!3d41.3851!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12a4a2b2b2b2b2b%3A0x5b9c7c3c3c3c3c3c!2sBarcelona%2C%20Spain!5e0!3m2!1ses!2ses!4v1234567890" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Oficina Valencia -->
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#valencia">
+                                        <i class="fas fa-map-marker-alt me-2 text-danger"></i> Valencia - Diseño
+                                    </button>
+                                </h2>
+                                <div id="valencia" class="accordion-collapse collapse" data-bs-parent="#accordionOfficinas">
+                                    <div class="accordion-body">
+                                        <div class="row">
+                                            <div class="col-md-6">
+                                                <h5>Información de Contacto</h5>
+                                                <ul class="list-unstyled">
+                                                    <li><strong>Dirección:</strong> Plaza Mayor, 789</li>
+                                                    <li><strong>CP:</strong> 46001 Valencia</li>
+                                                    <li><strong>Teléfono:</strong> +34 96 456 7890</li>
+                                                    <li><strong>Email:</strong> valencia@techsoluciones.com</li>
+                                                    <li><strong>Horario:</strong> Lun - Vie: 9:00 AM - 6:00 PM</li>
+                                                </ul>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <div class="ratio ratio-1x1">
+                                                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3020.5849585555636!2d-0.3763!3d39.4699!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd6048ffff9f5f5f%3A0x5b9c7c3c3c3c3c3c!2sValencia%2C%20Spain!5e0!3m2!1ses!2ses!4v1234567890" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Mapamundi con Cards -->
+            <section class="mt-5">
+                <h2 class="text-center mb-4">Presencia Global</h2>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="card text-center shadow-sm border-0 card-hover">
+                            <div class="card-body">
+                                <i class="fas fa-globe fa-2x text-primary mb-3"></i>
+                                <h5 class="card-title">Cobertura Internacional</h5>
+                                <p class="card-text">Atendemos clientes en más de 15 países de Europa y América Latina.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card text-center shadow-sm border-0 card-hover">
+                            <div class="card-body">
+                                <i class="fas fa-users fa-2x text-success mb-3"></i>
+                                <h5 class="card-title">Equipo Distribuido</h5>
+                                <p class="card-text">Profesionales en diferentes zonas horarias para mayor disponibilidad.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card text-center shadow-sm border-0 card-hover">
+                            <div class="card-body">
+                                <i class="fas fa-headset fa-2x text-info mb-3"></i>
+                                <h5 class="card-title">Soporte 24/7</h5>
+                                <p class="card-text">Asistencia técnica disponible en múltiples idiomas las 24 horas.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Mapa General -->
+            <section class="mt-5">
+                <h2 class="text-center mb-4">Mapa de Alcance</h2>
+                <div class="ratio ratio-16x9 rounded-3 overflow-hidden">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d3023.5849585555636!2d-3.7037399!3d40.4168!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1sOfficinas%20Madrid%20Barcelona%20Valencia!5e0!3m2!1ses!2ses!4v1234567890" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </section>
+
+            <!-- Botón WhatsApp flotante -->
+            <a href="https://wa.me/34612345678" class="whatsapp-btn" target="_blank" title="Contáctanos por WhatsApp">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>TechSoluciones</h5>
+                    <p>Soluciones tecnológicas innovadoras para tu negocio.</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Enlaces Rápidos</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-light">Inicio</a></li>
+                        <li><a href="quienes-somos.html" class="text-light">Quiénes somos</a></li>
+                        <li><a href="contacto.html" class="text-light">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5>Síguenos</h5>
+                    <a href="#" class="text-light me-2"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="text-light me-2"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-light me-2"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="text-light"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            <hr>
+            <div class="text-center">
+                <p>&copy; 2026 TechSoluciones. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
